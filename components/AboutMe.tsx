@@ -11,7 +11,7 @@ export default function AboutMe() {
             <p className="text-base leading-7 text-text-secondary sm:text-lg sm:leading-8">
               I’m a self-taught full-stack developer. I’ve spent a year building web applications for international freelance clients alongside senior engineers. I build products with the MERN stack and Next.js, including HandoutAI, the CompleteMe Assistant, and a clinic WhatsApp booking and queue system. I’m looking for a junior full-stack or AI product engineering role on a team that ships.
           </p>
-            <p className="mt-5 flex items-center gap-2 text-sm text-text-muted">
+            <p className="mt-5 flex flex-col items-start gap-1 text-sm text-text-muted sm:flex-row sm:items-center sm:gap-2">
               <span className="font-mono text-primary">LOCATION</span>
               Multan, Pakistan · Open to relocating to Lahore
             </p>

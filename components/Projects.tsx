@@ -55,9 +55,8 @@ function Projects() {
               'Store includes product management, cart, payments, and order tracking.',
             ]}
             technology={['Next.js', 'TypeScript', 'Stripe', 'MongoDB', 'Tool calling']}
-            image="/ecom.webp"
+            image="/ecom.png"
             imageAlt="CompleteMe storefront category page"
-            imageNote="Storefront preview; a chat-open assistant screenshot is still needed."
             link="https://ecom.talhadev.tech/"
             linkLabel="Visit Store"
             gitHubLink="https://github.com/TalhaRajput501/completeMe"

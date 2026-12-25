@@ -25,7 +25,6 @@ function App() {
             <p className="text-sm text-text-muted">
               © 2026 Muhammad Talha
             </p>
-            <p className="text-sm text-text-muted">Built with Next.js</p>
           </div>
         </footer>
 

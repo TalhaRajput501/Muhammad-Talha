@@ -1,14 +1,13 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { ArrowUpRight, Github, MessageCircleMore } from 'lucide-react'
+import { ArrowUpRight, Github } from 'lucide-react'
 
 type FeaturedProjectCardProps = {
   title: string
   description: string
   bullets: string[]
-  image?: string
+  image: string
   imageAlt?: string
-  imageNote?: string
   link: string
   linkLabel: string
   gitHubLink?: string
@@ -23,7 +22,6 @@ export function FeaturedProjectCard({
   bullets,
   image,
   imageAlt,
-  imageNote,
   link,
   linkLabel,
   gitHubLink,
@@ -34,26 +32,15 @@ export function FeaturedProjectCard({
   return (
     <article className="group grid overflow-hidden rounded-2xl border border-border bg-surface transition-colors duration-200 hover:-translate-y-0.5 hover:border-primary motion-reduce:transform-none lg:grid-cols-2">
       <div className={`relative flex min-h-64 flex-col justify-center overflow-hidden bg-background-secondary p-4 sm:p-6 ${reverse ? 'lg:order-2' : ''}`}>
-        {image ? (
-          <div className="relative aspect-video overflow-hidden rounded-lg border border-border">
-            <Image
-              src={image}
-              alt={imageAlt ?? `${title} product screenshot`}
-              fill
-              sizes="(max-width: 1024px) 100vw, 50vw"
-              className="object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transform-none"
-            />
-          </div>
-        ) : (
-          <div className="flex aspect-video flex-col items-center justify-center gap-4 rounded-lg border border-dashed border-primary/40 bg-background px-5 text-center">
-            <MessageCircleMore className="h-8 w-8 text-primary" aria-hidden="true" />
-            <div>
-              <p className="font-mono text-xs text-primary">SCREENSHOT PLACEHOLDER</p>
-              <p className="mt-2 text-sm text-text-secondary">Clinic public-site image pending</p>
-            </div>
-          </div>
-        )}
-        {imageNote && <p className="mt-3 font-mono text-[11px] leading-5 text-text-muted">{imageNote}</p>}
+        <div className="relative aspect-video overflow-hidden rounded-lg border border-border">
+          <Image
+            src={image}
+            alt={imageAlt ?? `${title} product screenshot`}
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transform-none"
+          />
+        </div>
       </div>
 
       <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">

@@ -1,4 +1,4 @@
-import { ArrowDownRight, Download, Github, Linkedin, MapPin } from 'lucide-react'
+import { ArrowDownRight, Download, Github, Linkedin } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import Button from './Button'
@@ -53,23 +53,23 @@ export default function Banner() {
             </Link>
           </div>
 
-          <div className="mt-11 grid max-w-2xl grid-cols-1 gap-4 border-t border-border pt-5 text-sm sm:grid-cols-3">
-            <div>
-              <span className="block font-semibold text-foreground">3</span>
-              <span className="text-text-muted">AI products built and tested live</span>
+          <div className="mt-11 grid w-full max-w-2xl grid-cols-3 gap-2 border-t border-border pt-5 text-left sm:gap-4">
+            <div className="min-w-0">
+              <span className="block text-2xl font-bold leading-none text-foreground sm:text-3xl">3</span>
+              <span className="mt-2 block break-words text-[11px] leading-4 text-text-muted sm:text-sm sm:leading-5">AI products deployed live</span>
             </div>
-            <div>
-              <span className="block font-semibold text-foreground">Live</span>
-              <span className="text-text-muted">Clinic booking and queue system</span>
+            <div className="min-w-0">
+              <span className="block text-2xl font-bold leading-none text-foreground sm:text-3xl">2</span>
+              <span className="mt-2 block break-words text-[11px] leading-4 text-text-muted sm:text-sm sm:leading-5">International freelance clients (US &amp; Australia)</span>
             </div>
-            <div>
-              <span className="flex items-center gap-1.5 font-semibold text-foreground"><MapPin className="h-4 w-4 text-primary" aria-hidden="true" />Multan</span>
-              <span className="text-text-muted">Open to relocating to Lahore</span>
+            <div className="min-w-0">
+              <span className="block text-2xl font-bold leading-none text-foreground sm:text-3xl">1</span>
+              <span className="mt-2 block break-words text-[11px] leading-4 text-text-muted sm:text-sm sm:leading-5">Live system running for a real clinic</span>
             </div>
           </div>
         </div>
 
-        <div className="hero-enter-delay mx-auto w-full max-w-[360px] lg:ml-auto">
+        <div className="hero-enter-delay mx-auto w-full max-w-[280px] sm:max-w-[360px] lg:ml-auto">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border bg-surface">
             <Image
               src="/talha.webp"
@@ -77,7 +77,7 @@ export default function Banner() {
               fill
               priority
               sizes="(max-width: 1024px) 80vw, 360px"
-              className="object-cover object-top"
+              className="object-contain object-top"
             />
           </div>
           <p className="mt-3 text-right font-mono text-xs text-text-muted">FULL-STACK · AI PRODUCTS</p>
