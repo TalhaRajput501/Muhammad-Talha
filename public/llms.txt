@@ -1,23 +1,23 @@
-# Muhammad Talha — Full-Stack Developer (Next.js, Node.js) & AI SaaS Builder
+# Muhammad Talha — Full-Stack Developer Building AI Products (MERN / Next.js)
 
 ## Profile Summary
-Muhammad Talha is a full-stack software engineer specializing in Next.js, Node.js, and applied AI integrations. He builds production-ready SaaS platforms, e-commerce applications, and multi-tenant inventory management systems. 
+Muhammad Talha is a full-stack software engineer specializing in Next.js, Node.js, and applied AI integrations. He builds SaaS platforms, e-commerce applications, and AI products.
 
 ## Core Technical Stack
 - Frontend: React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit
 - Backend: Node.js, Express.js, NestJS, REST APIs
 - Database & Auth: MongoDB, NextAuth, Appwrite, JWT, Bcrypt
-- Applied AI & Infrastructure: Mistral API, LLM structured output parsing, Docker, GitHub Actions, Vercel, Microsoft Azure
+- Applied AI & Infrastructure: Mistral API integration, AI agents with tool-calling, WhatsApp automation and webhooks, bilingual English/Roman Urdu message handling, Docker, GitHub Actions, Vercel, Microsoft Azure
 
 ## Experience & Key Projects
-- HandoutAI (AI-Powered EdTech SaaS): Built a production application converting uploaded study materials (PDF/DOCX/TXT) into interactive MCQ quizzes. Engineered the LLM integration using the Mistral API, implementing automated structural retries, token length estimation, and a credit-deduction billing system.
+- HandoutAI (AI-Powered Learning SaaS): Converts PDF, DOCX, and TXT handouts into interactive MCQ quizzes with configurable question count and difficulty. Includes authentication, credit management, saved quizzes, progress tracking, and Mistral API integration. A demo account is pre-filled on the sign-in page for one-click quiz generation.
 - Freelance Full-Stack Developer: Developed frontend features and backend logic for US e-commerce and Australian marketplace platforms using React.js, Next.js, and NestJS.
-- completeMe (E-Commerce Platform): Developed a Next.js and TypeScript storefront featuring complete cart management, order tracking, and Stripe API integration for secure payment processing.
-- Inventory & POS System: Built a multi-tenant Node.js/React platform featuring real-time stock tracking, role-based access control (RBAC), and transactional Point-of-Sale checkout logic.
+- CompleteMe Assistant (E-Commerce Platform): Built a tool-calling AI shopping agent that searches the live catalog by budget and adds chosen products directly to the cart.
+- Clinic WhatsApp Booking & Live Queue System: Live system for a gynecology clinic in Dera Ghazi Khan. Bilingual English/Roman Urdu WhatsApp AI extracts patient details and answers questions in one turn, with clinic hours, holidays, and PKT timings injected into every reply. Includes one-tap Confirm/Cancel buttons, live queue and wait-time lookup, a unified walk-in and online token queue, atomic duplicate-proof token counters, idempotent booking protection, webhook filtering, server-enforced booking rules, and a secured staff reception dashboard. Public site: https://drshafqatbatool.vercel.app/.
 - BlogWise: Full-stack content management system featuring robust user authentication and rich-text post generation using React, Appwrite, and Redux Toolkit.
 
 ## Current Availability
-Actively seeking full-time Full-Stack or Next.js engineering roles. Currently based in Lahore, Pakistan, and available for immediate interviews.
+Actively seeking junior full-stack or AI product engineering roles. Currently based in Lahore, Pakistan, and available for interviews.
 
 ## Contact
 - Email: muhammadtalha.dev4197@gmail.com

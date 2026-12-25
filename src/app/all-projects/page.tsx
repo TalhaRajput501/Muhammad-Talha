@@ -15,7 +15,7 @@ export default function Portfolio() {
           All My  <span className="text-transparent bg-clip-text bg-primary">Creations</span>
         </h2>
         <p className="text-lg text-text-secondary max-w-xl leading-relaxed text-center w-full mx-auto">
-          A comprehensive archive of everything I've built—from full-stack web applications and tools to experimental builds.
+          A comprehensive archive of everything I&apos;ve built—from full-stack web applications and tools to experimental builds.
         </p>
       </div>
 
@@ -24,30 +24,29 @@ export default function Portfolio() {
         {/* HandoutAI */}
         <FeaturedProjectCard
           mainTitle="Featured Project"
-          title="HandoutAI"
-          description="AI-powered platform that turns university handouts into MCQ practice quizzes. Students can study, test, track progress and improve."
+          title="HandoutAI: AI-Powered Learning SaaS"
+          description={<>Next.js, TypeScript, Node.js, MongoDB, and Mistral API. Converts PDF, DOCX, and TXT handouts into interactive MCQ quizzes with configurable question count and difficulty. Includes authentication, credit management, saved quizzes, and progress tracking; a demo account is pre-filled on the sign-in page for one-click quiz generation.</>}
           image="/handout.png"
-          technology={['Next.js', 'TypeScript', 'MongoDB', 'AI']}
+          technology={['Next.js', 'TypeScript', 'MongoDB', 'Mistral API', 'Node.js']}
           // link="https://handoutai.vercel.app/"
           link="https://handoutai.online/"
           gitHubLink="https://github.com/TalhaRajput501"
         />
 
 
-        {/* Inventory Management System */}
         <FeaturedProjectCard
-          title="Inventory Management System"
-          description="Complete inventory management solution with POS, stock tracking, reports, and multi-user management. It supports multi-user access with role-based permissions."
-          image="./lightInventory.webp"
-          technology={['React', 'Node.js', 'Express', 'MongoDB']}
-          link="https://inventoryflow.azurewebsites.net/"
-          gitHubLink="https://www.github.com/TalhaRajput501/stock-management-system"
+          mainTitle="Featured Project"
+          title="Clinic WhatsApp Booking & Live Queue System"
+          description={<ul className="list-disc pl-4 space-y-2"><li>Live system for a gynecology clinic in Dera Ghazi Khan. Bilingual English/Roman Urdu WhatsApp AI extracts patient details and answers questions in one turn, with live clinic hours, holidays, and PKT timings injected into every reply.</li><li>One-tap Confirm/Cancel WhatsApp buttons, live queue and wait-time lookup, and a unified walk-in and online token queue.</li><li>Production safeguards include atomic duplicate-proof token counters, idempotent protection against retried webhooks and double-taps, webhook filtering, server-enforced cutoff, shift, and per-phone booking rules, plus a secured staff reception dashboard with priority, skip, and re-queue controls.</li></ul>}
+          technology={['WhatsApp AI', 'Webhooks', 'Booking Automation', 'Live Queue']}
+          link="https://drshafqatbatool.vercel.app/"
+          linkLabel="Clinic Site"
         />
 
         {/* E-Commerce Platform */}
         <FeaturedProjectCard
           title="E-Commerce Platform"
-          description="Full-featured e-commerce platform with product management, cart, payments, and order tracking. Designed with administrative order management views."
+          description={<><p>Full-featured e-commerce platform with product management, cart, payments, and order tracking.</p><p className="mt-3">Built the Complete Me Assistant, an AI shopping agent with tool-calling that searches the live catalog by budget and adds chosen products directly to the cart.</p></>}
           image="./ecom.png"
           technology={['Next.js', 'Stripe', 'Tailwind', 'MongoDB']}
           // link="https://complete-me-beta.vercel.app/"

@@ -16,17 +16,17 @@ function Banner() {
 
           <div className="space-y-2">
             <h1 className="text-5xl sm:text-6xl font-extrabold text-foreground tracking-tight">
-              Hi, I'm <span className="text-transparent bg-clip-text bg-primary">Talha</span>
+              Hi, I&apos;m <span className="text-transparent bg-clip-text bg-primary">Talha</span>
             </h1>
-            {/* <h2 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-foreground">
-              a Full-stack engineer<br /><span className="text-transparent bg-clip-text bg-primary">who ships to production.</span>
-            </h2> */}
+            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+              Full-Stack Developer Building AI Products (MERN / Next.js)
+            </h2>
           </div>
 
           <p className="text-lg text-text-secondary max-w-xl leading-relaxed">
             A <span className='font-bold '>full-stack developer </span> who loves coding, tech, and building cool stuff. I build clean, modern web applications using <span className='font-bold '>TypeScript</span>, <span className='font-bold '>React</span>, <span className='font-bold '>Next.js</span>, and <span className='font-bold '>Express.js</span>.
           </p>
-          <p className="text-md text-text-secondary max-w-xl">I'm Open to <span className='font-bold '>freelance projects </span>, <span className='font-bold '>collaborations</span>, and <span className='font-bold '>full-time opportunities</span>.
+          <p className="text-md text-text-secondary max-w-xl">I&apos;m Open to <span className='font-bold '>freelance projects </span>, <span className='font-bold '>collaborations</span>, and <span className='font-bold '>full-time opportunities</span>.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 w-full justify-center sm:justify-start">

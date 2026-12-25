@@ -120,6 +120,13 @@ function Skills() {
           </div>
         </div>
 
+        <div className="bg-surface border border-border rounded-xl border-primary/50 p-4 sm:col-span-2 lg:col-span-3">
+          <h3 className="text-2xl font-bold text-foreground mb-2 text-center">AI</h3>
+          <p className="text-text-secondary leading-relaxed text-center">
+            LLM API integration (Mistral API), AI agents with tool-calling, WhatsApp automation and webhooks, bilingual English/Roman Urdu message handling, and idempotent booking flows.
+          </p>
+        </div>
+
       </div>
     </section>
 

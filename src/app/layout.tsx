@@ -26,11 +26,11 @@ const archivoBlack = Archivo_Black({
 
 // todo: Get the pictures generate by gemeni and use it before the deployment.
 export const metadata: Metadata = {
-  title: "Muhammad Talha | MERN & Next.js Developer",
-  description: "Explore the full-stack engineering portfolio of Muhammad Talha, specializing in production-ready React, Next.js, and Node.js applications.",
+  title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
+  description: "Explore Muhammad Talha's full-stack portfolio: HandoutAI, an AI shopping agent, and a live clinic WhatsApp booking and queue system.",
 
   // 1. Core indexing configurations
-  metadataBase: new URL("https://talhadevco.vercel.app"),
+  metadataBase: new URL("https://talhadev.tech"),
   alternates: {
     canonical: "/",
   },
@@ -44,13 +44,16 @@ export const metadata: Metadata = {
     "Full Stack Web Developer",
     "JavaScript Developer",
     "TypeScript Portfolio",
+    "AI Product Engineering",
+    "Mistral API",
+    "AI Agents",
   ],
 
   // 3. Open Graph (For LinkedIn, Discord, Facebook previews)
   openGraph: {
-    title: "Muhammad Talha | MERN & Next.js Developer",
-    description: "Explore the engineering portfolio of Muhammad Talha, a Full-Stack Web Developer specializing in production-grade React, Next.js, and Node.js applications. From complex MERN stack architectures to performance-optimized web systems, discover scalable software solutions built for the modern web.",
-    url: "https://talhadevco.vercel.app",
+    title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
+    description: "Full-stack developer building AI products including HandoutAI, a tool-calling shopping assistant, and a live clinic WhatsApp booking and queue system.",
+    url: "https://talhadev.tech",
     siteName: "TalhaDev Portfolio",
     images: [
       {
@@ -67,8 +70,8 @@ export const metadata: Metadata = {
   // 4. Twitter Cards (For X/Twitter link expansion)
   twitter: {
     card: "summary_large_image",
-    title: "Muhammad Talha | MERN & Next.js Developer",
-    description: "Full-Stack Engineer specializing in high-performance React, Next.js, and MERN applications. Building production-grade web systems with clean architecture.",
+    title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
+    description: "Full-stack developer building AI products with MERN and Next.js, including HandoutAI, a shopping assistant, and a live clinic WhatsApp system.",
     images: ["/talha-og.webp"],
   },
 

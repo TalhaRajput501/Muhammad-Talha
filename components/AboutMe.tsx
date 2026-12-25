@@ -12,7 +12,7 @@ export default function AboutMe() {
             Self-taught, <span className="text-transparent bg-clip-text bg-primary">learning by shipping.</span>  
           </h2>
           <p className="text-text-secondary leading-relaxed text-foreground text-xl">
-            I’m a self-taught full-stack developer. I’ve spent a year doing freelance work building web applications for International clients alongside senior engineers, and I build my own products on the MERN stack and Next.js, including <span className='font-bold '>HandoutAI</span> and <span className='font-bold '>completeMe</span>. I’m looking for a junior or associate full-stack role on a team that ships.
+            I’m a self-taught full-stack developer. I’ve spent a year doing freelance work building web applications for international clients alongside senior engineers, and I build products on the MERN stack and Next.js, including <span className='font-bold '>HandoutAI</span>, the <span className='font-bold '>CompleteMe Assistant</span>, and a <span className='font-bold '>clinic WhatsApp booking and queue system</span>. I’m looking for a junior full-stack or AI product engineering role on a team that ships.
           </p>
           {/* <button className="inline-flex items-center gap-2 px-5 py-2.5 border border-border rounded-lg text-foreground font-medium hover:bg-surface-hover transition-colors">
             More About Me
