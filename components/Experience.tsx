@@ -2,7 +2,7 @@ const roles = [
   {
     title: 'Frontend Developer (Freelance)',
     client: 'E-Commerce Platform, US-Based Client (Remote)',
-    dates: 'Feb 2026 – Sep 2026',
+    dates: 'Feb 2026 – Oct 2026',
     contributions: [
       'Maintained and extended a live, revenue-generating e-commerce platform, delivering client-requested features and fixes with React.js and Next.js alongside a senior developer.',
       'Built responsive UI components, integrated REST APIs, and improved SEO, responsiveness, and cross-browser compatibility.',
