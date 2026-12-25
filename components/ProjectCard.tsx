@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 // ProjectCard.tsx
 interface ProjectCardProps {
@@ -96,7 +97,14 @@ function ProjectCard({ title, description, image, link, gitHubLink, technology, 
         <div
           className={`sm:w-[50%] md:max-lg:w-[42%] md:max-lg:px-2 flex items-center justify-center ${picClassName}`}
         >
-          <img className="sm:w-[90%] md:max-lg:w-full h-auto rounded sm:rounded-lg sm:border sm:dark:border-none" src={image} alt={title} />
+          <Image
+            className="h-auto rounded sm:w-[90%] md:max-lg:w-full sm:rounded-lg sm:border"
+            src={image}
+            alt={`${title} screenshot`}
+            width={1200}
+            height={675}
+            sizes="(max-width: 640px) 90vw, (max-width: 1024px) 42vw, 600px"
+          />
         </div>
 
       </div>

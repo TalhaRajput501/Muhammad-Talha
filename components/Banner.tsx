@@ -1,94 +1,88 @@
-import { ArrowRight, Download } from 'lucide-react';
-import Image from 'next/image';
-import Button from './Button';
-function Banner() {
+import { ArrowDownRight, Download, Github, Linkedin, MapPin } from 'lucide-react'
+import Image from 'next/image'
+import Link from 'next/link'
+import Button from './Button'
 
-
+export default function Banner() {
   return (
-    <section id="home" className="pt-14  pb-16 px-6 max-w-7xl mx-auto">
-      <div className="grid lg:grid-cols-2 gap-12 items-center">
-        {/* Left Content */}
-        <div className="space-y-8">
-          {/* <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-surface text-sm font-medium text-text-secondary">
-            <span className="w-2 h-2 rounded-full bg-success animate-pulse"></span>
-            Full-Stack Developer - Open to roles
-          </div> */}
+    <section id="home" className="px-5 pb-20 pt-16 sm:px-8 sm:pb-24 sm:pt-24 lg:pt-28">
+      <div className="grid items-center gap-12 lg:grid-cols-[minmax(0,1.3fr)_minmax(280px,0.7fr)] lg:gap-16">
+        <div className="hero-enter max-w-2xl">
+          <p className="mono-label mb-5">FULL-STACK AI DEVELOPER — MERN / NEXT.JS</p>
+          <h1 className="max-w-[12ch] text-5xl font-extrabold leading-[1.04] text-foreground sm:text-6xl lg:text-7xl">
+            Muhammad Talha
+          </h1>
+          <p className="mt-7 max-w-[62ch] text-base leading-7 text-text-secondary sm:text-lg sm:leading-8">
+            I build and deploy AI products: a learning SaaS, an e-commerce agent with tool calling, and a live WhatsApp booking system running for a real clinic.
+          </p>
 
-          <div className="space-y-2">
-            <h1 className="text-5xl sm:text-6xl font-extrabold text-foreground tracking-tight">
-              Hi, I&apos;m <span className="text-transparent bg-clip-text bg-primary">Talha</span>
-            </h1>
-            <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
-              Full-Stack Developer Building AI Products (MERN / Next.js)
-            </h2>
+          <div className="mt-6 inline-flex min-h-11 items-center gap-3 rounded-full border border-border bg-surface px-4 py-2 text-sm text-foreground">
+            <span className="relative flex h-2.5 w-2.5" aria-hidden="true">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-success opacity-40 motion-reduce:animate-none" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-success" />
+            </span>
+            Open to Junior AI Engineer / AI Intern roles
           </div>
 
-          <p className="text-lg text-text-secondary max-w-xl leading-relaxed">
-            A <span className='font-bold '>full-stack developer </span> who loves coding, tech, and building cool stuff. I build clean, modern web applications using <span className='font-bold '>TypeScript</span>, <span className='font-bold '>React</span>, <span className='font-bold '>Next.js</span>, and <span className='font-bold '>Express.js</span>.
-          </p>
-          <p className="text-md text-text-secondary max-w-xl">I&apos;m Open to <span className='font-bold '>freelance projects </span>, <span className='font-bold '>collaborations</span>, and <span className='font-bold '>full-time opportunities</span>.
-          </p>
-
-          <div className="flex flex-wrap items-center gap-4 w-full justify-center sm:justify-start">
-            <Button
-              link="/all-projects"
-              fill={true}
-            >
-              View My Work
-              <ArrowRight className="w-4 h-4" />
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Button link="/#projects" className="min-h-12">
+              View AI Projects
+              <ArrowDownRight className="h-4 w-4" aria-hidden="true" />
             </Button>
-
-            <Button
-              download="Talha_MERN.pdf"
-              link="/Talha.pdf"
-              fill={false}
-            >
+            <Button link="/Talha.pdf" fill={false} download="Muhammad_Talha_FullStack_AI.pdf" className="min-h-12">
               Download CV
-              <Download className="w-4 h-4" />
+              <Download className="h-4 w-4" aria-hidden="true" />
             </Button>
+            <Link
+              href="https://github.com/TalhaRajput501"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+              className="inline-flex h-12 w-12 items-center justify-center rounded-lg border border-border text-text-secondary transition-colors hover:border-primary hover:text-primary"
+            >
+              <Github className="h-5 w-5" aria-hidden="true" />
+            </Link>
+            <Link
+              href="https://www.linkedin.com/in/m-talha-dev/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+              className="inline-flex h-12 w-12 items-center justify-center rounded-lg border border-border text-text-secondary transition-colors hover:border-primary hover:text-primary"
+            >
+              <Linkedin className="h-5 w-5" aria-hidden="true" />
+            </Link>
           </div>
 
+          <div className="mt-11 grid max-w-2xl grid-cols-1 gap-4 border-t border-border pt-5 text-sm sm:grid-cols-3">
+            <div>
+              <span className="block font-semibold text-foreground">3</span>
+              <span className="text-text-muted">AI products built and tested live</span>
+            </div>
+            <div>
+              <span className="block font-semibold text-foreground">Live</span>
+              <span className="text-text-muted">Clinic booking and queue system</span>
+            </div>
+            <div>
+              <span className="flex items-center gap-1.5 font-semibold text-foreground"><MapPin className="h-4 w-4 text-primary" aria-hidden="true" />Multan</span>
+              <span className="text-text-muted">Open to relocating to Lahore</span>
+            </div>
+          </div>
         </div>
 
-        {/* Right Content / Image */}
-        <div className="relative flex justify-center lg:justify-end items-center   rounded-full bg-background">
-          {/* Background Glow */}
-          <div className="absolute inset-0 bg-primary/20 blur-[120px]    rounded-full " />
-
-          {/* Master Container */}
-          <div className="relative w-full max-w-[600px]   aspect-square flex items-end justify-center rounded-3xl overflow-hidden     pb-">
-
-            {/* 1. SVG Background */}
+        <div className="hero-enter-delay mx-auto w-full max-w-[360px] lg:ml-auto">
+          <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border bg-surface">
             <Image
-              src="/bg.svg"
-              alt="Tech Background"
+              src="/talha.webp"
+              alt="Portrait of Muhammad Talha"
               fill
               priority
-              className="object-contain z-0 inset-0 "
+              sizes="(max-width: 1024px) 80vw, 360px"
+              className="object-cover object-top"
             />
-
-            {/* 2. Radial Vignette Layer */}
-            {/* <div className="absolute inset-0 pointer-events-none z-[5] bg-[radial-gradient(ellipse_at_center,transparent_30%,#070b18_85%)]  flex" /> */}
-
-            {/* 3. Portrait Image */}
-            <div className="relative w-[85%] h-[95%] z-10  my-auto -mt-4 sm:-mt-9  ">
-              <Image
-                src="/talha.webp"
-                alt="Talha"
-                className="w-full h-full object-contain object-bottom "
-                fill
-              />
-            </div>
-
           </div>
-
+          <p className="mt-3 text-right font-mono text-xs text-text-muted">FULL-STACK · AI PRODUCTS</p>
         </div>
-
       </div>
     </section>
-
   )
 }
-
-export default Banner
-

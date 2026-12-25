@@ -1,27 +1,60 @@
-# Muhammad Talha — Full-Stack Developer Building AI Products (MERN / Next.js)
+# Muhammad Talha — Full-Stack AI Developer (MERN / Next.js)
 
-## Profile Summary
-Muhammad Talha is a full-stack software engineer specializing in Next.js, Node.js, and applied AI integrations. He builds SaaS platforms, e-commerce applications, and AI products.
+> Muhammad Talha is a full-stack AI developer who builds and deploys AI products: a learning SaaS, an e-commerce AI agent with tool calling, and a live WhatsApp clinic booking and queue system. Based in Multan, Pakistan; open to relocating to Lahore.
+
+## About
+
+Self-taught full-stack developer with almost one year of freelance experience building web applications for US and Australian clients alongside senior engineers. Specializes in applied AI: LLM API integration, AI agents with tool calling, structured outputs, and WhatsApp automation. Seeking a Junior AI Engineer, AI Intern, junior full-stack, or AI product engineering role on a team that ships.
 
 ## Core Technical Stack
-- Frontend: React, Next.js (App Router), TypeScript, Tailwind CSS, Redux Toolkit
-- Backend: Node.js, Express.js, NestJS, REST APIs
-- Database & Auth: MongoDB, NextAuth, Appwrite, JWT, Bcrypt
-- Applied AI & Infrastructure: Mistral API integration, AI agents with tool-calling, WhatsApp automation and webhooks, bilingual English/Roman Urdu message handling, Docker, GitHub Actions, Vercel, Microsoft Azure
 
-## Experience & Key Projects
-- HandoutAI (AI-Powered Learning SaaS): Converts PDF, DOCX, and TXT handouts into interactive MCQ quizzes with configurable question count and difficulty. Includes authentication, credit management, saved quizzes, progress tracking, and Mistral API integration. A demo account is pre-filled on the sign-in page for one-click quiz generation.
-- Freelance Full-Stack Developer: Developed frontend features and backend logic for US e-commerce and Australian marketplace platforms using React.js, Next.js, and NestJS.
-- CompleteMe Assistant (E-Commerce Platform): Built a tool-calling AI shopping agent that searches the live catalog by budget and adds chosen products directly to the cart.
-- Clinic WhatsApp Booking & Live Queue System: Live system for a gynecology clinic in Dera Ghazi Khan. Bilingual English/Roman Urdu WhatsApp AI extracts patient details and answers questions in one turn, with clinic hours, holidays, and PKT timings injected into every reply. Includes one-tap Confirm/Cancel buttons, live queue and wait-time lookup, a unified walk-in and online token queue, atomic duplicate-proof token counters, idempotent booking protection, webhook filtering, server-enforced booking rules, and a secured staff reception dashboard. Public site: https://drshafqatbatool.vercel.app/.
-- BlogWise: Full-stack content management system featuring robust user authentication and rich-text post generation using React, Appwrite, and Redux Toolkit.
+- **AI & LLM:** Mistral API, OpenAI, Groq, AI agents, tool calling, structured outputs, Hugging Face, WhatsApp automation and webhooks, bilingual English/Roman Urdu message handling, idempotent booking flows
+- **Frontend:** React, Next.js (App Router), TypeScript, JavaScript (ES6+), Tailwind CSS, shadcn/ui, Redux Toolkit
+- **Backend:** Node.js, Express.js, NestJS, REST API design
+- **Database & Auth:** MongoDB, NextAuth, Appwrite, JWT, Clerk, Stripe
+- **Tools & DevOps:** Git, GitHub, Vercel, Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, Postman
 
-## Current Availability
-Actively seeking junior full-stack or AI product engineering roles. Currently based in Lahore, Pakistan, and available for interviews.
+## Deployed AI Systems
+
+### Clinic WhatsApp Booking & Live Queue System — Live
+- Live system for a gynecology clinic in Dera Ghazi Khan, Pakistan.
+- Bilingual English/Roman Urdu WhatsApp AI extracts patient details and answers questions in a single turn, with live clinic hours, holidays, and PKT timings injected into every reply.
+- One-tap Confirm/Cancel WhatsApp buttons, live queue and wait-time lookup, unified walk-in and online token queue.
+- Production safeguards: atomic duplicate-proof token counters, idempotent protection against retried webhooks and double-taps, webhook filtering, server-enforced cutoff/shift/per-phone booking rules, secured staff reception dashboard with priority, skip, and re-queue controls.
+- Public site: https://drshafqatbatool.vercel.app/
+
+### HandoutAI — AI-Powered Learning SaaS — Live Demo
+- Converts PDF, DOCX, and TXT handouts into interactive MCQ quizzes with configurable question count and difficulty.
+- Mistral API integration with automatic retries; authentication, credit management for usage-based billing, saved quizzes, PDF export, progress tracking.
+- Demo account is pre-filled on the sign-in page for one-click quiz generation.
+- Live: https://handoutai.online/ — Code: https://github.com/TalhaRajput501/handoutAI
+
+### CompleteMe — E-Commerce Platform with AI Agent — Live Demo
+- Full-stack store: product browsing, cart, Stripe checkout, order workflows, authentication and session management.
+- Complete Me Assistant: an AI shopping agent with LLM tool calling that searches the live catalog by budget, answers customer requests, looks up orders, and adds chosen products directly to the cart.
+- Live: https://ecom.talhadev.tech/ — Code: https://github.com/TalhaRajput501/completeMe
+
+## Other Projects
+
+- **BlogWise / WiseBlogs:** Full-stack blog platform with secure authentication, rich-text posts, and image uploads (React, Express, Appwrite, Redux Toolkit). Live: https://wiseblogs.vercel.app — Code: https://github.com/TalhaRajput501/BlogWise
+
+## Experience
+
+- **Frontend Developer (Freelance), US e-commerce client (Remote), Feb 2026 – Sep 2026:** Maintained and extended a live, revenue-generating e-commerce platform with React.js and Next.js alongside a senior developer; responsive UI, REST API integration, SEO and cross-browser improvements.
+- **Full-Stack Developer (Freelance), Australian marketplace client (Remote), Apr 2026 – Jun 2026:** Frontend and backend features with NestJS, React.js, and Next.js, collaborating with senior developers.
+
+## Education
+
+- BS Computer Science (BSCS), Virtual University of Pakistan
+
+## Availability
+
+Actively seeking Junior AI Engineer, AI Intern, junior full-stack, or AI product engineering roles. Also open to freelance projects and collaborations. Based in Multan, Pakistan; open to relocating to Lahore. Expected response time: within 24 hours.
 
 ## Contact
+
 - Email: muhammadtalha.dev4197@gmail.com
+- Phone: +92 319 1748730
+- Portfolio: https://talhadev.tech/
 - GitHub: https://github.com/TalhaRajput501
 - LinkedIn: https://www.linkedin.com/in/m-talha-dev/
-- Portfolio: https://www.talhadev.tech/
-- Phone: +92 3191748730

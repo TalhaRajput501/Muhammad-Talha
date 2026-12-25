@@ -5,67 +5,29 @@ html {
 }
 
 :root {
-  /* =========================
-     Backgrounds
-     ========================= */
-  --background: #070b18;
-  --background-secondary: #0b1020;
-  --surface: #111827;
-  --surface-hover: #151e32;
-
-  /* =========================
-     Borders
-     ========================= */
-  --border: #202a40;
-  --border-hover: #343f5c;
-
-  /* =========================
-     Text
-     ========================= */
-  --foreground: #f8fafc;
-  --text-primary: #f8fafc;
-  --text-secondary: #cbd5e1;
+  --background: #0a0f1e;
+  --background-secondary: #0c1424;
+  --surface: #0f172a;
+  --surface-hover: #121d32;
+  --border: #1e293b;
+  --border-hover: #2dd4bf;
+  --foreground: #f1f5f9;
+  --text-primary: #f1f5f9;
+  --text-secondary: #a8b4c5;
   --text-muted: #94a3b8;
-
-  /* =========================
-     Brand / Accent
-     ========================= */
-  --primary: #8b5cf6;
-  --primary-hover: #7c3aed;
-  --primary-light: #a78bfa;
-
-  /* =========================
-     Secondary Accent
-     ========================= */
-  --secondary: #3b82f6;
-  --secondary-light: #60a5fa;
-
-  /* =========================
-     Status / Supporting Colors
-     ========================= */
+  --primary: #2dd4bf;
+  --primary-hover: #5eead4;
+  --primary-light: #99f6e4;
+  --secondary: #2dd4bf;
+  --secondary-light: #5eead4;
   --success: #22c55e;
   --warning: #f59e0b;
   --danger: #ef4444;
-
-  /* =========================
-     Gradients
-     ========================= */
-  --gradient-primary: linear-gradient(135deg,
-      #8b5cf6 0%,
-      #6366f1 50%,
-      #3b82f6 100%);
-
-  --gradient-background: linear-gradient(135deg,
-      #070b18 0%,
-      #0b1020 50%,
-      #0d1024 100%);
 }
 
-
-
-
-/* Tailwind v4 theme */
 @theme {
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
   --color-background: var(--background);
   --color-background-secondary: var(--background-secondary);
 
@@ -90,4 +52,59 @@ html {
   --color-success: var(--success);
   --color-warning: var(--warning);
   --color-danger: var(--danger);
+}
+
+body {
+   background: var(--background);
+   color: var(--foreground);
+   font-family: var(--font-inter), sans-serif;
+}
+
+::selection {
+   color: var(--background);
+   background: var(--primary);
+}
+
+:focus-visible {
+   outline: 2px solid var(--primary);
+   outline-offset: 3px;
+}
+
+.mono-label {
+   color: var(--primary);
+   font-family: var(--font-jetbrains-mono), monospace;
+   font-size: 0.75rem;
+   font-weight: 500;
+   line-height: 1.5;
+}
+
+.hero-enter {
+   animation: hero-enter 420ms ease-out both;
+}
+
+.hero-enter-delay {
+   animation: hero-enter 480ms 80ms ease-out both;
+}
+
+@keyframes hero-enter {
+   from {
+      opacity: 0;
+      transform: translateY(10px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   *,
+   *::before,
+   *::after {
+      scroll-behavior: auto !important;
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+   }
 }

@@ -1,33 +1,23 @@
 import "./globals.css"
 import type { Metadata, Viewport } from "next"
-import { Akaya_Kanadaka, Archivo_Black, Permanent_Marker, Poppins } from "next/font/google"
+import { Inter, JetBrains_Mono } from "next/font/google"
 import { Navbar } from "../../components"
 
-const poppins = Poppins({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
-  variable: "--font-poppins",
+  variable: "--font-inter",
+  display: "swap",
 })
-const permanentMarker = Permanent_Marker({
+const jetBrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-permanent-marker",
-})
-const akayaKanadaka = Akaya_Kanadaka({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-akaya-kanadaka",
-})
-const archivoBlack = Archivo_Black({
-  subsets: ["latin"],
-  weight: ["400"],
-  variable: "--font-archivo-black",
+  variable: "--font-jetbrains-mono",
+  display: "swap",
 })
 
 // todo: Get the pictures generate by gemeni and use it before the deployment.
 export const metadata: Metadata = {
   title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
-  description: "Explore Muhammad Talha's full-stack portfolio: HandoutAI, an AI shopping agent, and a live clinic WhatsApp booking and queue system.",
+  description: "Full-stack AI developer building HandoutAI, a tool-calling shopping assistant, and a live WhatsApp booking system for a clinic.",
 
   // 1. Core indexing configurations
   metadataBase: new URL("https://talhadev.tech"),
@@ -52,7 +42,7 @@ export const metadata: Metadata = {
   // 3. Open Graph (For LinkedIn, Discord, Facebook previews)
   openGraph: {
     title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
-    description: "Full-stack developer building AI products including HandoutAI, a tool-calling shopping assistant, and a live clinic WhatsApp booking and queue system.",
+    description: "Full-stack AI developer building HandoutAI, a tool-calling shopping assistant, and a live clinic WhatsApp booking system.",
     url: "https://talhadev.tech",
     siteName: "TalhaDev Portfolio",
     images: [
@@ -71,7 +61,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Muhammad Talha | Full-Stack Developer Building AI Products (MERN / Next.js)",
-    description: "Full-stack developer building AI products with MERN and Next.js, including HandoutAI, a shopping assistant, and a live clinic WhatsApp system.",
+    description: "Full-stack AI developer building HandoutAI, a tool-calling shopping assistant, and a live clinic WhatsApp booking system.",
     images: ["/talha-og.webp"],
   },
 
@@ -89,6 +79,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
+  themeColor: "#0A0F1E",
 }
 
 export default function RootLayout({
@@ -99,9 +90,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${poppins.variable} ${permanentMarker.variable} ${akayaKanadaka.variable} ${archivoBlack.variable} h-full antialiased scroll-smooth`}
+      className={`${inter.variable} ${jetBrainsMono.variable} h-full antialiased scroll-smooth`}
     >
-      <body className="min-h-screen max-w-[1400px] mx-auto bg-background">
+      <body className="min-h-screen  max-w-[1300px]  mx-auto bg-background font-sans text-foreground">
         <Navbar />
         {children}
       </body>

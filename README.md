@@ -1,69 +1,60 @@
-# 👋 Hi, I'm Talha Rajput  
+# Hi, I'm Muhammad Talha
 
-🚀 **MERN Stack Developer** | Passionate about building modern, scalable web apps.  
+**Full-Stack AI Developer (MERN / Next.js)** — I build and deploy AI products: a learning SaaS, an e-commerce agent with tool calling, and a live WhatsApp clinic booking system.
 
----
-
-## 🧑‍💻 About Me
-- 💡 Intermediate MERN stack developer with hands-on experience in **React, Node.js, Express, MongoDB**.  
-- 🎨 Love building full-stack apps with clean UI/UX using **Tailwind CSS & Redux**.  
-- 🔒 Skilled in implementing **JWT authentication, secure APIs, and role-based access**.  
-- 📊 Interested in creating **dashboards, blogs, and management systems**.  
-- 🌱 Currently learning **WebSockets, MongoDB Aggregation, and advanced React patterns**.  
+🌐 [talhadev.tech](https://talhadev.tech) · 💼 [LinkedIn](https://www.linkedin.com/in/m-talha-dev/) · 📧 muhammadtalha.dev4197@gmail.com
 
 ---
 
-## 🛠️ Tech Stack
-- **Frontend**: React, Redux, Vite, Tailwind CSS  
-- **Backend**: Node.js, Express, Appwrite  
-- **Database**: MongoDB, Appwrite Database  
-- **Other Tools**: Git, GitHub, Vercel, Netlify, Postman  
+## About Me
 
----
+- Self-taught full-stack developer with almost one year of freelance experience building web apps for **US and Australian clients** alongside senior engineers.
+- I specialize in **applied AI**: LLM API integration, AI agents with tool calling, structured outputs, and WhatsApp automation.
+- Based in Multan, Pakistan — open to relocating to Lahore.
+- Currently seeking a **Junior AI Engineer / AI Intern** or junior full-stack role on a team that ships.
 
-## 📂 Projects
-### 📖 [Blog Website](#)
-- CRUD functionality with **Appwrite backend**.  
-- Users can sign up, create, edit, delete blogs.  
-- Supports image uploads and rich-text editor.  
+## Deployed AI Systems
 
-### 🏪 [Stock Management System](#)
-- Role-based authentication (**Admin & Employee**).  
-- Manage products, sales, and stock levels.  
-- Dashboard with charts (bar & pie).  
-- Manage User from Dashboard.  
-- The site features a fully responsive design and a smooth, user-friendly interface. 
+### 🏥 Clinic WhatsApp Booking & Live Queue System — *Live*
+Live system for a gynecology clinic in Dera Ghazi Khan. Bilingual **English/Roman Urdu WhatsApp AI** extracts patient details and answers questions in one turn, with live clinic hours and PKT timings injected into every reply. One-tap Confirm/Cancel buttons, live queue and wait-time lookup, unified walk-in + online token queue, atomic duplicate-proof token counters, idempotent booking protection, webhook filtering, and a secured staff reception dashboard.
+**Live:** [drshafqatbatool.vercel.app](https://drshafqatbatool.vercel.app/)
 
-### 🌐 [Agency Website](#)
-- A professional **multi-page business website** built with **Pug**.  
-- Highlights **services, team members, and portfolio** in a modern layout.  
-- **Responsive design** with SEO-friendly structure for better visibility.  
+### 🎓 [HandoutAI — AI-Powered Learning SaaS](https://github.com/TalhaRajput501/handoutAI) — *Live Demo*
+Converts PDF, DOCX, and TXT handouts into interactive MCQ quizzes with configurable question count and difficulty. Mistral API integration, authentication, credit management, saved quizzes, PDF export, and progress tracking. Demo account pre-filled on sign-in for one-click testing.
+**Live:** [handoutai.online](https://handoutai.online/)
 
+### 🛒 [CompleteMe — E-Commerce with AI Agent](https://github.com/TalhaRajput501/completeMe) — *Live Demo*
+Full-stack store with browsing, cart, Stripe checkout, and order workflows — plus the **Complete Me Assistant**, an AI shopping agent with LLM tool calling that searches the live catalog by budget, looks up orders, and adds products directly to the cart.
+**Live:** [ecom.talhadev.tech](https://ecom.talhadev.tech/)
 
-### ☁️ [Weather App](#)
-- A hands-on **learning project** to practice API integration.  
-- Built using **HTML, CSS, JavaScript**, and the **OpenWeather API**.  
-- Provides **real-time weather data** for any city with a simple search.  
-- Clean, minimal UI for a smooth user experience.  
+## Tech Stack
 
-### 🔒 [Password Manager](#)
-- A hands-on **learning project** to practice HTML, CSS, JS and LocalStorage.  
-- Built using **HTML, CSS, JavaScript**, and the **Local Storage**.  
-- **Add**, **edit**, and **delete** entries (site, username/email, password)
-- Clean, minimal UI for a smooth user experience.  
+- **AI & LLM:** Mistral API, OpenAI, Groq, Tool Calling, AI Agents, Structured Outputs, Hugging Face, WhatsApp Automation & Webhooks
+- **Frontend:** TypeScript, React, Next.js, Redux Toolkit, Tailwind CSS, shadcn/ui
+- **Backend:** Node.js, Express.js, NestJS, REST APIs, JWT, Clerk, Stripe
+- **Database:** MongoDB, Appwrite
+- **Tools & DevOps:** Git, GitHub, Vercel, Docker, GitHub Actions (CI/CD), Nginx, Postman
 
+## Experience
 
-### 🎯 [Portfolio Contact Form](#)
-- Built with **React + EmailJS**.  
-- Visitors can reach out directly by submitting the contact form, which delivers messages straight to my inbox.  
+- **Frontend Developer (Freelance)** — US e-commerce client, Feb 2026 – Sep 2026. Maintained and extended a live, revenue-generating platform with React.js/Next.js alongside a senior developer.
+- **Full-Stack Developer (Freelance)** — Australian marketplace client, Apr 2026 – Jun 2026. Frontend and backend features with NestJS, React.js, and Next.js.
 
----
+## Other Projects
 
-## 📬 Contact Me
-- 📧 **Email**: muhammadtalha.dev4197@gmail.com 
-- 💼 **LinkedIn**: [linkedin.com/in/m-talha-dev](#)  
-- 💻 **GitHub**: [github.com/TalhaRajput501](#)  
+- **[BlogWise](https://github.com/TalhaRajput501/BlogWise)** — Full-stack blog platform with authentication, rich-text posts, and image uploads (React, Express, Appwrite). [Live](https://wiseblogs.vercel.app)
+- **Stock Management System** — Role-based access (Admin/Employee), product, sales, and stock management with chart dashboards.
+- **Agency Website** — Multi-page business site with responsive, SEO-friendly structure.
+- **Weather App** — Real-time weather for any city via OpenWeather API.
+- **Password Manager** — CRUD credential manager with LocalStorage.
 
----
+## Education
 
-✨ _“Code is like humor. When you have to explain it, it’s bad.”_  
+BS Computer Science (BSCS) — Virtual University of Pakistan
+
+## Contact
+
+- 📧 **Email:** muhammadtalha.dev4197@gmail.com
+- 💼 **LinkedIn:** [linkedin.com/in/m-talha-dev](https://www.linkedin.com/in/m-talha-dev/)
+- 🌐 **Portfolio:** [talhadev.tech](https://talhadev.tech)
+- 📱 **Phone:** +92 319 1748730

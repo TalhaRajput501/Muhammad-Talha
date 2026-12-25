@@ -1,24 +1,22 @@
-import { Layers, Lightbulb, MonitorSmartphone, User } from 'lucide-react'
-import React from 'react'
-
 export default function AboutMe() {
   return (
-    // About Section 
-    <section id="about" className="py-20  px-6  mx-auto border-t border-border/50 " >
-      <div className="  items-center max-w-3xl mx-auto">
-        <div className=" justify-center text-center mb-1">
-          <div className="text-primary text-sm font-bold tracking-wider uppercase mb-2">About Me</div>
-          <h2 className="text-4xl font-extrabold text-foreground leading-tight mb-2">
-            Self-taught, <span className="text-transparent bg-clip-text bg-primary">learning by shipping.</span>  
+    <section id="about" className="border-t border-border px-5 py-20 sm:px-8 sm:py-24">
+      <div className="mx-auto  max-w-[1300px] ">
+        <p className="mono-label mb-4">About</p>
+        <div className="grid gap-8 lg:grid-cols-[0.7fr_1.3fr] lg:gap-16">
+          <h2 className="max-w-[14ch] text-3xl font-bold leading-tight text-foreground sm:text-4xl">
+            Self-taught. Learning by shipping.
           </h2>
-          <p className="text-text-secondary leading-relaxed text-foreground text-xl">
-            I’m a self-taught full-stack developer. I’ve spent a year doing freelance work building web applications for international clients alongside senior engineers, and I build products on the MERN stack and Next.js, including <span className='font-bold '>HandoutAI</span>, the <span className='font-bold '>CompleteMe Assistant</span>, and a <span className='font-bold '>clinic WhatsApp booking and queue system</span>. I’m looking for a junior full-stack or AI product engineering role on a team that ships.
+          <div className="max-w-[68ch]">
+            <p className="text-base leading-7 text-text-secondary sm:text-lg sm:leading-8">
+              I’m a self-taught full-stack developer. I’ve spent a year building web applications for international freelance clients alongside senior engineers. I build products with the MERN stack and Next.js, including HandoutAI, the CompleteMe Assistant, and a clinic WhatsApp booking and queue system. I’m looking for a junior full-stack or AI product engineering role on a team that ships.
           </p>
-          {/* <button className="inline-flex items-center gap-2 px-5 py-2.5 border border-border rounded-lg text-foreground font-medium hover:bg-surface-hover transition-colors">
-            More About Me
-            <User className="w-4 h-4" />
-          </button> */}
-        </div> 
+            <p className="mt-5 flex items-center gap-2 text-sm text-text-muted">
+              <span className="font-mono text-primary">LOCATION</span>
+              Multan, Pakistan · Open to relocating to Lahore
+            </p>
+          </div>
+        </div>
       </div>
     </section>
   )

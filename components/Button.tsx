@@ -1,11 +1,18 @@
 import Link from 'next/link'
-import React from 'react'
+import type { ComponentProps, ReactNode } from 'react'
 
-export default function Button({ children, link, fill = true, ...props }: { children: React.ReactNode, link: string, fill?: boolean, [key: string]: any }) {
+type ButtonProps = Omit<ComponentProps<typeof Link>, 'href' | 'className'> & {
+  children: ReactNode
+  link: string
+  fill?: boolean
+  className?: string
+}
+
+export default function Button({ children, link, fill = true, className = '', ...props }: ButtonProps) {
   return (
     <Link
       href={link}
-      className={`${fill ? 'inline-flex   gap-2 px-6 py-3 bg-primary text-white font-medium rounded-lg hover:bg-primary-hover transition-colors' : 'inline-flex items-center gap-2 px-6 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-surface-hover transition-colors'} items-center w-full justify-center sm:w-fit`}
+      className={`${fill ? 'border border-primary bg-primary text-background hover:bg-primary-hover' : 'border border-border bg-transparent text-foreground hover:border-primary hover:text-primary'} inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold transition-colors focus-visible:outline-offset-4 sm:w-fit ${className}`}
       {...props}
     >
       {children}

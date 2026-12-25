@@ -1,78 +1,97 @@
-import { ExternalLink, Github, MessageCircleMore } from "lucide-react";
-import Link from "next/link";
-import type { ReactNode } from "react";
+import Image from 'next/image'
+import Link from 'next/link'
+import { ArrowUpRight, Github, MessageCircleMore } from 'lucide-react'
 
-export const FeaturedProjectCard = ({ title, description, image, link, gitHubLink, technology, mainTitle, linkLabel }: { title: string; description: ReactNode; image?: string; link: string; gitHubLink?: string; technology: string[]; mainTitle?: string; linkLabel?: string }) => {
+type FeaturedProjectCardProps = {
+  title: string
+  description: string
+  bullets: string[]
+  image?: string
+  imageAlt?: string
+  imageNote?: string
+  link: string
+  linkLabel: string
+  gitHubLink?: string
+  technology: string[]
+  status: string
+  reverse?: boolean
+}
+
+export function FeaturedProjectCard({
+  title,
+  description,
+  bullets,
+  image,
+  imageAlt,
+  imageNote,
+  link,
+  linkLabel,
+  gitHubLink,
+  technology,
+  status,
+  reverse = false,
+}: FeaturedProjectCardProps) {
   return (
-    <div className="flex flex-col bg-surface border border-border rounded-xl overflow-hidden hover:border-primary/50 hover:shadow-[0_0_30px_rgba(139,92,246,0.1)] transition-all duration-300">
-      {/* Featured Tag */}
-      {mainTitle && (
-        <div className="absolute z-10 m-4">
-          <span className="px-3 py-1 text-xs font-semibold bg-primary text-white rounded-full shadow-lg">
-            {mainTitle}
-          </span>
-        </div>
-      )}
-      
-      {/* Image Wrapper */}
-      <div className="w-full aspect-video bg-background-secondary border-b border-border overflow-hidden relative group">
+    <article className="group grid overflow-hidden rounded-2xl border border-border bg-surface transition-colors duration-200 hover:-translate-y-0.5 hover:border-primary motion-reduce:transform-none lg:grid-cols-2">
+      <div className={`relative flex min-h-64 flex-col justify-center overflow-hidden bg-background-secondary p-4 sm:p-6 ${reverse ? 'lg:order-2' : ''}`}>
         {image ? (
-          <img 
-            src={image} 
-            alt={title} 
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" 
-          />
+          <div className="relative aspect-video overflow-hidden rounded-lg border border-border">
+            <Image
+              src={image}
+              alt={imageAlt ?? `${title} product screenshot`}
+              fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
+              className="object-cover transition-transform duration-300 group-hover:scale-[1.02] motion-reduce:transform-none"
+            />
+          </div>
         ) : (
-          <div className="w-full h-full flex flex-col gap-2 items-center justify-center text-text-muted">
-            <MessageCircleMore className="w-10 h-10" />
-            <span>WhatsApp booking and live queue</span>
+          <div className="flex aspect-video flex-col items-center justify-center gap-4 rounded-lg border border-dashed border-primary/40 bg-background px-5 text-center">
+            <MessageCircleMore className="h-8 w-8 text-primary" aria-hidden="true" />
+            <div>
+              <p className="font-mono text-xs text-primary">SCREENSHOT PLACEHOLDER</p>
+              <p className="mt-2 text-sm text-text-secondary">Clinic public-site image pending</p>
+            </div>
           </div>
         )}
+        {imageNote && <p className="mt-3 font-mono text-[11px] leading-5 text-text-muted">{imageNote}</p>}
       </div>
 
-      {/* Content */}
-      <div className="p-6 flex flex-col flex-grow">
-        <h3 className="text-xl font-bold text-foreground mb-2">{title}</h3>
-        <div className="text-text-secondary text-sm mb-6 flex-grow leading-relaxed">
-          {description}
-        </div>
+      <div className="flex flex-col justify-center p-6 sm:p-8 lg:p-10">
+        <p className="mono-label mb-4 inline-flex items-center gap-2">
+          <span className="h-2 w-2 rounded-full bg-primary" aria-hidden="true" />
+          {status}
+        </p>
+        <h3 className="text-2xl font-bold leading-tight text-foreground sm:text-[28px]">{title}</h3>
+        <p className="mt-4 max-w-[58ch] text-sm leading-6 text-text-secondary sm:text-base sm:leading-7">{description}</p>
 
-        {/* Tech Stack */}
-        <div className="flex flex-wrap gap-2 mb-6">
-          {technology.map((tech) => (
-            <span
-              key={tech}
-              className="px-2.5 py-1 text-xs font-medium bg-background-secondary border border-border text-text-secondary rounded-md"
-            >
-              {tech}
-            </span>
+        <ul className="mt-4 space-y-2.5 text-sm leading-6 text-text-secondary">
+          {bullets.map((bullet) => (
+            <li key={bullet} className="flex gap-3">
+              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" aria-hidden="true" />
+              <span>{bullet}</span>
+            </li>
           ))}
-        </div>
+        </ul>
 
-        {/* Actions */}
-        <div className="flex items-center gap-3 mt-auto flex-col sm:flex-row">
-          <Link
-            href={link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-primary text-white text-sm font-medium rounded-lg hover:bg-primary-hover transition-colors w-full"
-          >
-            {linkLabel ?? "Try as guest"}
-            <ExternalLink className="w-4 h-4" />
+        <ul className="mt-6 flex flex-wrap gap-2" aria-label={`${title} technologies`}>
+          {technology.map((tech) => (
+            <li key={tech} className="rounded border border-border px-2.5 py-1 font-mono text-[11px] text-text-muted">{tech}</li>
+          ))}
+        </ul>
+
+        <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3">
+          <Link href={link} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-semibold text-primary underline-offset-4 hover:underline">
+            {linkLabel}
+            <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </Link>
           {gitHubLink && (
-            <Link
-              href={gitHubLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex-1 flex items-center justify-center gap-2 px-4 py-2 bg-background-secondary border border-border text-foreground text-sm font-medium rounded-lg hover:bg-surface-hover hover:border-border-hover transition-all w-full"
-            >
+            <Link href={gitHubLink} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 text-sm font-medium text-text-secondary underline-offset-4 hover:text-primary hover:underline">
               GitHub
-              <Github className="w-4 h-4" />
+              <Github className="h-4 w-4" aria-hidden="true" />
             </Link>
           )}
         </div>
       </div>
-    </div>
-  );
-};
+    </article>
+  )
+}

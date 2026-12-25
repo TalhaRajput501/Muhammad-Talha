@@ -1,9 +1,7 @@
-'use client';
-import { Heart } from 'lucide-react';
-import { Coffee } from 'lucide-react';
-import { Navbar, Banner, Skills, Projects } from '../../components'
+import { Banner, Skills, Projects } from '../../components'
 import AboutMe from '../../components/AboutMe';
 import Contact from '../../components/Contact'
+import Experience from '../../components/Experience'
 
 
 function App() {
@@ -15,29 +13,19 @@ function App() {
         className=' mx-auto  '
       >
    
-        {/* Hero section  */}
         <Banner />
-
-        {/* About me  */}
+        <Projects />
         <AboutMe />
-
-        {/* My skills  */}
-        <Skills /> 
-
-        <Projects /> 
-
-        {/* Contact me  */}
+        <Skills />
+        <Experience />
         <Contact />
 
-        {/* Footer */}
-        <footer className="border-t border-border bg-background-secondary py-8">
-          <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+        <footer className="border-t border-border bg-background-secondary py-8 w-full">
+          <div className="mx-auto flex  flex-col items-center justify-between gap-3 px-5 text-center sm:flex-row sm:px-8 sm:text-left">
             <p className="text-sm text-text-muted">
-              © 2026 Talha. All rights reserved.
+              © 2026 Muhammad Talha
             </p>
-            <div className="flex items-center gap-2 text-sm text-text-muted">
-              Built with <Heart className="w-4 h-4 text-danger fill-danger" /> and lots of <Coffee className="w-4 h-4 text-[#d4a373]" />
-            </div>
+            <p className="text-sm text-text-muted">Built with Next.js</p>
           </div>
         </footer>
 
